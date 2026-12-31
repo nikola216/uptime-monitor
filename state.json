@@ -8,7 +8,7 @@
   "trainer_bot": {
     "alerted": true,
     "down_since": 1795083019,
-    "fails": 129,
+    "fails": 130,
     "last_error": "опрос не отвечает: fetch failed"
   }
 }
